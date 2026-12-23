@@ -33,7 +33,7 @@ const JELOVNIK = {
           { name: "Omlet sa sirom ili šunkom", name_bg:"Омлет със сирене или шунка", name_ro:"Omletă cu brânză sau șuncă", name_en:"Omelette with Cheese or Ham", gr: "200gr", price: 350 },
           { name: "Omlet sa slaninom", name_bg:"Омлет с бекон", name_ro:"Omletă cu bacon", name_en:"Omelette with Bacon", gr: "200gr", price: 400 },
           { name: "Pohovani kačkavalj", name_bg:"Панирано кашкавал", name_ro:"Cașcaval pane", name_en:"Breaded Cheese", gr: "300gr", price: 600 },
-          { name: "Beli muž", name_en:"Melted Cheese", name_bg:"Топено сирене", name_ro:"Brânză topită", sub: "Topljeni sir", sub_en:"Melted cheese", sub_bg:"Топено сирене", sub_ro:"Brânză topită", gr: "300gr", price: 700 },
+          { name: "Belmuž", name_en:"Melted Cheese", name_bg:"Топено сирене", name_ro:"Brânză topită", sub: "Topljeni sir", sub_en:"Melted cheese", sub_bg:"Топено сирене", sub_ro:"Brânză topită", gr: "300gr", price: 700 },
           { name: "Tortilje sa nadevom", name_bg:"Пълнени тортили", name_ro:"Tortilla cu umplutură", name_en:"Filled Tortillas", gr: "300gr", price: 450 },
           { name: "Tortilja sa piletinom", name_bg:"Тортила с пиле", name_ro:"Tortilla cu pui", name_en:"Chicken Tortilla", gr: "300gr", price: 850 },
           { name: "Šampinjoni", name_bg:"Печурки на скара", name_ro:"Ciuperci la grătar", name_en:"Grilled Mushrooms", gr: "300gr", price: 450 },
@@ -162,7 +162,7 @@ const JELOVNIK = {
       {
         title: "Gotova jela", title_en:"Ready Meals", title_bg:"Готови ястия", title_ro:"Mâncăruri gata",
         items: [
-          { name: "Pasulj na tavče", name_bg:"Боб в тавче", name_ro:"Fasole la tavă", name_en:"Baked Beans", gr: "300gr", price: 600 },
+          { name: "Pasulj", name_bg:"Боб", name_ro:"Fasole", name_en:"Beans", gr: "300gr", price: 600 },
           { name: "Jagnjeće sarmice sa pavlakom", name_bg:"Агнешки сарми със заквасена сметана", name_ro:"Sarmale de miel cu smântână", name_en:"Lamb Cabbage Rolls with Sour Cream", gr: "300gr", price: 800 },
           { name: "Gulaš", name_bg:"Гулаш", name_ro:"Gulaș", name_en:"Beef Goulash", gr: "300gr", price: 1000 },
           { name: "Janija", name_bg:"Агнешка яхния", name_ro:"Tocăniță de miel", name_en:"Lamb Goulash", gr: "300gr", price: 900 },
